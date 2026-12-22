@@ -2,7 +2,7 @@ anyio==4.2.0
 blinker==1.7.0
 colorama==0.4.4
 commonmark==0.9.1
-docutils==0.20.1
+docutils==0.23.1
 exceptiongroup==1.2.0
 feedgenerator==2.1.0
 ghp-import==2.0.2
